@@ -6,4 +6,4 @@ Welcome to the omicsplayground wiki!
 
 * [Mastering Shiny](https://mastering-shiny.org/) by Hadley Wickham (book)
 * [Advanced R](https://adv-r.hadley.nz/) by Hadley Wickham (book)
-* [Big Book of R](https://www.bigbookofr.com/) by Oscar Baruffa (ebook)
+* [Outstanding User Interfaces with Shiny](https://unleash-shiny.rinterface.com/index.html) by David Granjon
