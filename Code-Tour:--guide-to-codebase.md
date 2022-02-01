@@ -10,21 +10,19 @@ _[under construction...]_
 
 * **R**: Non-shiny R code: algorithms, plotting functions,etc. Code should not include Shiny code. All code should run without GUI. Files are loosely categorized and prefixed with `gx-`, `pgx-` upon the expected input object type. 
 
-* **build**
+* **build**: Some scripts to build supporting databases that are used by OP
 
-* **cache**
+* **cache**: Cache objects used for speeding up the start 
 
-* **data**
+* **data**: Contains the binary PGX files. Each PGX contains pre-computed experiment data.
 
-* **docker**
+* **docker**: Scripts to build the docker image
 
-* **ext**
+* **ext**: External files and packages needed by OP
 
-* **lib**
+* **lib**: Built library files, annotation and reference files.
 
-* **logs**
+* **logs**: Log files
 
-* **R**
-
-* **scripts**
+* **scripts**: Example scripts to build some PGX files.
 
