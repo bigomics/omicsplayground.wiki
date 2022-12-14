@@ -2,24 +2,31 @@ This page gives a guide to the codebase as found in the develop branch. This is 
 
 ## Folders
 
-* **.github/workflows**: 
+* **.github**: 
 
-* **R**: 
+* **.vscode**: 
 
 * **build**: 
 
-* **cache**: 
+* **components**: 
 
 * **data**: 
 
+* **dev**: 
+
 * **docker**: 
 
-* **ext**: 
+* **extdata**: 
 
 * **lib**: 
 
-* **logs**: 
+* **renv**: 
 
-* **scripts**: 
+* **scss**: 
 
-* **shiny**: 
+* **serverfonts**: 
+
+* **tests**: 
+
+* **tools**: 
+
