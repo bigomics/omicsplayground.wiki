@@ -2,31 +2,31 @@ This page gives a guide to the codebase as found in the develop branch. This is 
 
 ## Folders
 
-* **.github**: 
+* **.github**: workflows for github actions and other github-related files
 
-* **.vscode**: 
+* **.vscode**: settings files for vscode
 
-* **build**: 
+* **build**: stand-alone scripts to build different omics datasets
 
-* **components**: 
+* **components**: all back-end logic and Shiny code 
 
-* **data**: 
+* **data**: two random files
 
-* **dev**: 
+* **dev**: scripts related to golem and development utils
 
-* **docker**: 
+* **docker**: dockerfiles and shiny server/proxy files
 
-* **extdata**: 
+* **extdata**: data from external databases or sources that are used in the app
 
-* **lib**: 
+* **lib**: internal data needed by the app
 
-* **renv**: 
+* **renv**: files related to renv
 
-* **scss**: 
+* **scss**: files related to scss
 
-* **serverfonts**: 
+* **serverfonts**: files related to fonts
 
-* **tests**: 
+* **tests**: testthat testing infrastructure
 
-* **tools**: 
+* **tools**: random scripts and utils
 
