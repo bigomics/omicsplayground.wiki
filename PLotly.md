@@ -1,4 +1,4 @@
-# Plotly
+# Guide on best practices with plotly
 
 ## Plotting large datasets:
 
