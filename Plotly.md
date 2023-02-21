@@ -1,7 +1,7 @@
 # Plotly
 
 ## Plotting large datasets:
-- worked well across tabs, multiple plots, and 1M point
+- Plotly worked well with large datasets, both across tabs, multiple plots, and ~1M points.
 - to reduce rendering time and memory usage, possible solutions:
 * plotly marker has max display, which limits number of plots displayed. Needs further investigation on backend algo.
 * for plots that do not require all points (eg. volcano): sort the points based on their importance, eg. test statistics and give those points priority. Inform users that this is happening.
