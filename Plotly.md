@@ -1,5 +1,18 @@
 # Guide on best practices with plotly
 
+## Stacked barplot
+Available at `pgx.stackedBarplot`.
+Documentation coming soon.
+
+## Boxplot
+Available at `pgx.boxplot.PLOTLY`.
+Documentation coming soon.
+
+## Barplot (option with or without mean +/- sd)
+Available at `pgx.barplot.PLOTLY`.
+Documentation coming soon.
+
+
 ## Plotting large datasets:
 
 Plotly worked well with large datasets, both across tabs, multiple plots, and ~1M points. To reduce rendering time and memory usage, possible solutions:
