@@ -8,6 +8,9 @@ We install the miniconda environment manager
 
 `reticulate::install_miniconda()`
 
-Install the `kaleido` package in order to export plots. This will be installed on the `r-reticulate` environment, which will is loaded on the `global.R`
+Install the `kaleido` package (and dependencies) in order to export plots. This will be installed on the `r-reticulate` environment, which will is loaded on the `global.R`
+
+`reticulate::conda_install(envname = "r-reticulate", packages = "plotly")`
 
 `reticulate::conda_install(envname = "r-reticulate", packages = "python-kaleido")`
+
