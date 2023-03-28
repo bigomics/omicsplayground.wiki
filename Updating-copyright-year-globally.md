@@ -15,7 +15,7 @@ Open a text editor and paste the following Bash script:
 #!/bin/bash
 
 # Set the current year
-current_year="2023"
+current_year="2024"
 
 # Custom header to add
 custom_header="##\n## This file is part of the Omics Playground project.\n## Copyright (c) 2018-${current_year} BigOmic>
