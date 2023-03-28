@@ -18,7 +18,7 @@ Open a text editor and paste the following Bash script:
 current_year="2024"
 
 # Find all R script files in the current directory and its subdirectories
-find . -type f -iname "*.R" | while read -r file; do
+find . -type f \( -iname "*.R" -o -iname "*.r" \) | while read -r file; do
   # Use the 'sed' command to search and replace the copyright line
   sed -i -E "s/Copyright \(c\) 2018-([0-9]{2,4}) BigOmics Analytics SA. All rights reserved./Copyright (c) 2018-${current_year} BigOmics Analytics SA. All rights reserved./g" "$file"
 done
@@ -42,7 +42,7 @@ Execute the script by running the following command in the terminal:
 ./update_copyright.sh
 ```
 
-This script will search for all R script files (*.R) in the current directory and its subdirectories, and update the copyright line as follows:
+This script will search for all R script files (*.R / *.r) in the current directory and its subdirectories, and update the copyright line as follows:
 
 From:
 
