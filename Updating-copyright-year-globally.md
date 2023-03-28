@@ -15,12 +15,20 @@ Open a text editor and paste the following Bash script:
 #!/bin/bash
 
 # Set the current year
-current_year="2024"
+current_year="2023"
 
-# Find all R script files in the current directory and its subdirectories
+# Custom header to add
+custom_header="##\n## This file is part of the Omics Playground project.\n## Copyright (c) 2018-${current_year} BigOmic>
+
+# Find all R script files (with .R and .r extensions) in the current directory and its subdirectories
 find . -type f \( -iname "*.R" -o -iname "*.r" \) | while read -r file; do
-  # Use the 'sed' command to search and replace the copyright line
-  sed -i -E "s/Copyright \(c\) 2018-([0-9]{2,4}) BigOmics Analytics SA. All rights reserved./Copyright (c) 2018-${current_year} BigOmics Analytics SA. All rights reserved./g" "$file"
+  # Check if the file has the copyright line
+  if ! grep -qE "Copyright \(c\) 2018-([0-9]{2,4})" "$file"; then
+    # If the copyright line is not found, add the custom header to the beginning of the file
+    sed -i "1i $custom_header" "$file"
+  else
+    # If the copyright line is found, update it
+    sed -i -E "s/Copyright \(c\) 2018-([0-9]{2,4}) BigOmics Analytics SA. All rights reserved./Copyright (c) 2018-${cur>  fi
 done
 ```
 
@@ -51,6 +59,8 @@ From:
 To:
 
 `Copyright (c) 2018-2024`
+
+If the R file does not have a copyright statement, it will automatically add it.
 
 ### 4. Commit and push the changes
 
