@@ -1,7 +1,6 @@
-## Title guidelines
+## Title guidelines [Writting ongoing]
 
-
-## Legend guidelines
+## Legend guidelines [Writting ongoing]
 
 1. Legend title: Include a clear, concise title that describes the purpose or content of the plot. Keep the title format and placement consistent across all plots. Title should be in bold in the legend, followed by a comma. 
 
