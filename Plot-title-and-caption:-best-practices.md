@@ -1,4 +1,9 @@
-1. Title: Include a clear, concise title that describes the purpose or content of the plot. Keep the title format and placement consistent across all plots. Title should be in bold in the legend, followed by a comma. 
+## Title guidelines
+
+
+## Legend guidelines
+
+1. Legend title: Include a clear, concise title that describes the purpose or content of the plot. Keep the title format and placement consistent across all plots. Title should be in bold in the legend, followed by a comma. 
 
 * **This is an example title.** Here is the example legend description, following the title.
 
