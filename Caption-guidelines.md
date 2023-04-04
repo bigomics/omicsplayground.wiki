@@ -6,7 +6,7 @@ Per plot, we will have two arguments, `caption` and `info.text`, as seen below.
 
 
 
-**Info.text**: Information on how the plot is produced, which default options are used, and which options the user changed. Can include references, formulas, and more complex information.
+**Info.text**: Information on how the plot is produced, algorythm, how is the plot used, which default options are used, and which options the user changed. Can include references, formulas, and more complex information.
 * No limit in size
 
 **Caption**: A brief description of the goal of the plot, similar to a science/nature article. 
