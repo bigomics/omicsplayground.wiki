@@ -6,10 +6,10 @@ Per plot, we will have two arguments, `caption` and `info.text`, as seen below.
 
 
 
-**Info.text**: Information on how the plot is produced, algorythm, how is the plot used, which default options are used, and which options the user changed. Can include references, formulas, and more complex information.
+**Info.text**: Can be seen as "materials & emthods". It contains information on how the plot is produced, algorythm, how is the plot used, which default options are used, and which options the user changed. Can include references, formulas, and more complex information.
 * No limit in size
 
-**Caption**: A brief description of the goal of the plot, similar to a science/nature article. 
+**Caption**: Classical caption of scientific plots. A brief description of the goal of the plot, similar to a science/nature article. 
 * Maximum size of 3 lines (check plot) or 
 * 160 characters for small plots
 * 260 characters for half a page plots
