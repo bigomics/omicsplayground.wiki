@@ -1,4 +1,4 @@
-## Legend guidelines
+## How to edit caption in Omics Playground
 
 Per plot, we will have two arguments, `caption` and `info.text`, as seen below.
 
