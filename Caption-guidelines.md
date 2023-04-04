@@ -1,5 +1,7 @@
 ## Legend guidelines
 
+Per plot, we will have two arguments, `caption` and `info.text`, as seen below.
+
 <img width="461" alt="image" src="https://user-images.githubusercontent.com/28757711/229768920-d4611f28-0dd5-40cb-ab0a-a14fbfbec7de.png">
 
 
