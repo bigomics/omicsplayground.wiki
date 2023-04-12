@@ -28,6 +28,7 @@
 `apt-get install libbz2-dev`
 `apt-get install libpcre2-dev`
 `apt-get install libcurl4-openssl-dev`
+`apt-get install librsvg2-dev`
 `apt install default-jdk`
 `apt install libssl-dev`
 `apt install libudunits2-dev`
