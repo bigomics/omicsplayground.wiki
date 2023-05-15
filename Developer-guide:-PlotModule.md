@@ -24,4 +24,49 @@ Here's a list of the `PlotModuleUI` function arguments along with a brief descri
 
 These arguments allow for a high degree of customization for the PlotModuleUI, making it adaptable to various use cases and user preferences.
 
+## Plot tabs inside cards
 
+**Function:**
+Provide the option of using cards inside a PlotModule. Info button are the same between two plots. The download button will download the active plot and the options button will display the options for the selected plot.
+
+**Usage:**
+On the PlotModuleUI we have to use the arguments cards and card_names:
+
+`card`: Bool value. If TRUE, cards will be used.
+
+`card_names`: Name of the cards as in `c("card1", "card2")`.
+
+
+Exemple UI:
+```
+PlotModuleUI(
+    ns("pltmod"),
+    plotlib = c("plotly","base"),
+    info.text = info_text,
+    download.fmt = c("png", "pdf", "csv"),
+    title = "Dataset explorer",
+    cards = TRUE,
+    card_names = c("card1", "card2")
+  )
+```
+On the PlotModuleServer we have to create as many servers as cards. In this example, we have two plots, so two servers:
+
+ID is shared between the UI declaration and all the servers
+We just specify which servers correspond to which card numerically
+
+```
+PlotModuleServer(
+      "pltmod",
+      plotlib = "plotly",
+      func = plot.RENDER,
+      func2 = modal_plot.RENDER,
+      card = 1
+)
+PlotModuleServer(
+      "pltmod",
+      plotlib = "base",
+      func = plot.RENDER2,
+      func2 = modal_plot.RENDER2,
+      card = 2
+)
+```
