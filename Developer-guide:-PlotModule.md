@@ -24,7 +24,7 @@ Here's a list of the `PlotModuleUI` function arguments along with a brief descri
 
 These arguments allow for a high degree of customization for the PlotModuleUI, making it adaptable to various use cases and user preferences.
 
-## Plot tabs inside cards
+## Tabs with plots inside cards
 
 **Function:**
 Provide the option of using cards inside a PlotModule. Info button are the same between two plots. The download button will download the active plot and the options button will display the options for the selected plot.
