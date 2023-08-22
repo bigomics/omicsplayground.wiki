@@ -11,7 +11,7 @@
 3. Download the kernel update
 `https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi`
 
-4. Set WSL2 as default
+4. Set WSL2 22.04 as default
 `wsl --set-default-version 2`
 
 5. Get Ubuntu 22.04.2 LTS [here](https://apps.microsoft.com/store/detail/ubuntu-22042-lts/9PN20MSR04DW)
